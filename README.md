@@ -57,8 +57,11 @@ Health Recommendations
 
 👨‍💻 Author
 Pawan Dilip Chaudhari
+
 B.Tech in Artificial Intelligence & Data Science
+
 Datta Meghe Institute of Higher Education and Research (DMIHER)
+
 
 GitHub: https://github.com/pawanchaudhariw2006-ctrl
 
