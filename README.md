@@ -1,4 +1,5 @@
 BMI Calculator
+
 A simple and responsive Body Mass Index (BMI) Calculator built using Python Flask. This application allows users to calculate their BMI based on height and weight and determine their health category instantly.
 
 🚀 Features
@@ -52,6 +53,8 @@ BMI History Tracking
 User Authentication
 Data Visualization Dashboard
 Health Recommendations
+
+
 👨‍💻 Author
 Pawan Dilip Chaudhari
 B.Tech in Artificial Intelligence & Data Science
